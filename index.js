@@ -144,4 +144,4 @@ function getMostExpensiveItem(items) {
   },0)
   // TODO
 }
-console.log(getMostExpensiveItem(INVENTORY))
+// console.log(getMostExpensiveItem(INVENTORY))
